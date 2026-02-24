@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+</head>
+<head>
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+<body>
+    <div class="container">
+        <h2>Serverless Notes App</h2>
+        <h3>Create Note</h3>
+        <input type="number" id="createId" placeholder="Note ID">
+        <input type="text" id="createTitle" placeholder="Note Title">
+        <input type="text" id="createContent" placeholder="Note Content">
+        <button onclick="createNote()">Save Note</button>
+        <h3>Retrieve Note</h3>
+        <input type="number" id="getId" placeholder="Note ID">
+        <input type="text" id="getTitle" placeholder="Note Title">
+        <button onclick="getNote()">Get Note</button>
+
+        <pre id="result"></pre>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>         
